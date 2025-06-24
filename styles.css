@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #000000;
+  background-color: #e7e7e7;
+}
+
+h1 {
+  margin-right: 30px;
+  text-align: center;
+}
+
+#board {
+  margin-left: auto;
+  margin-right: auto;
+  width: 375px;
+  height: 375px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 5px;
+}
+
+.square {
+  width: 120px;
+  height: 120px;
+  border: 1px solid #d3d3d3;
+  background-color: #f5f5f5;
+  font-size: 40px;
+  display: flex;
+  border: #000000 solid 1px;
+  justify-content: center;
+  align-items: center;
+}
+
+.square:hover {
+  background-color: #e2e2e2;
+}
+
+
+#restartButton {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  height: 40px;
+  width: 150px;
+  background-color: #ffffff;
+  border: 1px solid #292929;
+  border-radius: 40px;
+  font-size: 18px;
+}
+
+#restartButton:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+
+
+
+#title {
+  margin-bottom: 20px;
+}
+
+.Tic-tac-all {
+  margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+  .square {
+    width: 100px;
+    height: 100px;
+  }
+
+  #board {
+    margin-left: 250px;
+    width: 200px;
+    height: 200px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 5px;
+  }
+
+  #restartButton {
+  display: block;
+  margin-left: 500px;
+  margin-right: auto;
+  height: 40px;
+  width: 150px;
+  background-color: #ffffff;
+  border: 1px solid #292929;
+  border-radius: 40px;
+  font-size: 18px;
+}
+
+
+h2{
+  margin-left: 500px; 
+}
+
+.all-box{
+  margin-left: -100px;
+}
+}
+
+
+
+@media (max-width: 768px) {
+  .square {
+    width: 100px;
+    height: 100px;
+  }
+
+  #board {
+    margin-left: 250px;
+    width: 200px;
+    height: 200px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 5px;
+  }
+
+  #restartButton {
+  display: block;
+  margin-left: 500px;
+  margin-right: auto;
+  height: 40px;
+  width: 150px;
+  background-color: #ffffff;
+  border: 1px solid #292929;
+  border-radius: 40px;
+  font-size: 18px;
+}
+
+
+h2{
+  margin-left: 500px; 
+}
+
+.all-box{
+  margin-left: -100px;
+}
+}
